@@ -4,13 +4,6 @@
 
 This repository demonstrates the design, implementation, and security improvement of a DevSecOps CI/CD pipeline built around OWASP Juice Shop (an intentionally vulnerable web application). The project simulates a full exploit-and-fix lifecycle, integrating automated security gates, secure coding practices, and secret management into a GitHub Actions workflow.
  
-## :technologist: Team
-
-1. IT24102109 Dissanayake D.M.K.H
-2. IT24100860 Fernando S.K
-3. IT24100368 Thaveesha L.H.K
-4. IT24101240 Santhilani W.M.K
-
 ## :toolbox: Architecture & Technology Stack
 
 The application is containerized using Docker and Docker Compose. A custom Node.js/Express middleware reverse proxy sits in front of Juice Shop to enforce security controls (SQLi filtering, XSS filtering, IDOR ownership checks, and directory restrictions).
@@ -86,4 +79,11 @@ docker-compose up -d
 9.	GitHub, "GitHub Actions Documentation." https://docs.github.com/en/actions
 
 10.	GitHub, "About protected branches." https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches
+
+## :technologist: Team
+
+1. Dissanayake D.M.K.H
+2. Fernando S.K
+3. Thaveesha L.H.K
+4. Santhilani W.M.K
 
