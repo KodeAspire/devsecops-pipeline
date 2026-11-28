@@ -156,6 +156,16 @@ app.use('/rest/basket', (req, res, next) => {
   next();
 });
 
+// ---------------- FTP DIRECTORY BLOCK ----------------
+app.use('/ftp', (req, res, next) => {
+  // Allow direct file access to legitimate files (like legal.md) but block directory listing
+  if (req.path === '/' || req.path === '') {
+    console.warn(`[BLOCKED] Unauthenticated FTP directory listing attempt`);
+    return res.status(403).json({ error: 'Forbidden', message: 'Directory listing disabled' });
+  }
+  next();
+});
+
 // ---------------- PROXY (MUST BE LAST) ----------------
 app.use('/', proxy(TARGET, {
   // Preserve Authorization header when forwarding
